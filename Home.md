@@ -4,3 +4,4 @@ in this repo you will find python scripts to extract information from OpenMaps w
 IN order to run this file, you need to load in a csv with the UUID of the resource(s) you wish to access. 
 
 
+In addition, you'll find scoring tables that refer to the DANS FAIRDat and CSIRO OzNome evaluations.  
